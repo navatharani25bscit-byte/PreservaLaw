@@ -9,3 +9,6 @@
 
 ## 3. Application Outcome / Use
 - Users can understand digital evidence preservation guidance through topic-specific explanations and examples, test key concepts, and access a concise reference when needed.
+
+## 4. Project Scaffold
+- **Prompt:** Create a React 19 and Vite application named PreservaLaw - Digital Evidence Preservation Guide with a clean project structure and reusable components. commit it
